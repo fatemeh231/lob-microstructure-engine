@@ -259,10 +259,10 @@ This is a personal quant research project,⁪ but feedback and suggestions are w
 Seyedeh Fatemeh Hosseininasab
 CS Student | Toobit Analyst | Quant Trader
 
-  📧 Email: [your-email@example.com]
-  💼 LinkedIn: linkedin.com/in/fatemeh-hosseininasab
-  🐙 GitHub: github.com/fatemeh231
-  🐦 X (Twitter): x.com/fatemeh1299
+  📧 Email: [seyedehfatemehhosseininasab2@gmail.com]
+  💼 LinkedIn: [linkedin.com/in/fatemeh-hosseininasab]
+  🐙 GitHub: [github.com/fatemeh231]
+  🐦 X (Twitter): [x.com/fatemeh1299]
 
 📜 License
 This project is licensed under the MIT License - see the LICENSE

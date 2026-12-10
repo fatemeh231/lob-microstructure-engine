@@ -40,7 +40,7 @@ def get_lob_data(sym, ex_list, lim):
     data_feed.EXCHANGE_IDS = ex_list
     
     try:
-        # asyncio.run is perfectly safe here in Streamlit's isolated cache thread
+        # asyncio.run creates a fresh, clean event loop in Streamlit's background thread
         df = asyncio.run(data_feed.fetch_global_order_book(symbol=sym, limit=lim))
     except Exception as e:
         st.error(f"Data fetch error: {e}")
@@ -114,8 +114,7 @@ if df is not None and not df.empty:
     
     # --- Exchange OBI Table ---
     st.subheader("🏢 Exchange-Level OBI (Top 10 levels)")
-    # Using st.dataframe safely. If background_gradient still causes issues, we can remove the styling.
     st.dataframe(ex_obi.style.background_gradient(cmap='RdYlGn', subset=['obi']), use_container_width=True)
 
 else:
-    st.error("❌ Failed to fetch data. The exchanges may be temporarily throttling the connection. Wait 10 seconds and the cache will retry.")
+    st.error("❌ Failed to fetch data. The exchanges may be temporarily throttling the connection.")

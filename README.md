@@ -7,7 +7,7 @@
 
 > **A real-time, multi-exchange perpetual futures liquidity radar that reveals hidden order book walls, calculates Order Book Imbalance (OBI), and simulates slippage — built by a Toobit analyst.**
 
-![Dashboard Preview](docs/dashboard_preview.png)
+![Dashboard Preview](docs/dashboard_preview.png)[https://lob-microstructure-engine-bt3akdvx86uoqe62xg8thp.streamlit.app/live_depth_chart]
 
 ---
 

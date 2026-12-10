@@ -114,7 +114,7 @@ if df is not None and not df.empty:
     
     # --- Exchange OBI Table ---
     st.subheader("🏢 Exchange-Level OBI (Top 10 levels)")
-    st.dataframe(ex_obi.style.background_gradient(cmap='RdYlGn', subset=['obi']), use_container_width=True)
+    st.dataframe(ex_obi, use_container_width=True, hide_index=True)
 
 else:
     st.error("❌ Failed to fetch data. The exchanges may be temporarily throttling the connection.")
